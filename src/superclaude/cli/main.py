@@ -236,6 +236,8 @@ def doctor(verbose: bool):
     """
     from .doctor import run_doctor
 
+import utils.transport
+import utils.session
     click.echo("🔍 SuperClaude Doctor\n")
 
     results = run_doctor(verbose=verbose)
